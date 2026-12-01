@@ -1,0 +1,16 @@
+{
+  "seed": 271828,
+  "instances": 280,
+  "all_start_passes": 74,
+  "tied_diagonal_example": {
+    "lower": "22403804527260219/45035996273704960",
+    "upper": "44807609054520439/90071992547409920",
+    "threshold_approximation": 0.49746439250731234,
+    "critical_point": [
+      0.19798174899061294,
+      0.2233667900991079
+    ],
+    "squared_score_excess_at_9_20": "-4993/43681",
+    "squared_score_excess_at_1_2": "11/1225"
+  }
+}

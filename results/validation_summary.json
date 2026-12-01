@@ -1,0 +1,180 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "published": [
+    {
+      "step": 0.27,
+      "method": "PGM",
+      "updates": 1,
+      "first_move": 3.925231146709438e-17,
+      "objective": 0.20294372515228593,
+      "selected_residual_at_step": 0.0,
+      "x1": 0.20000000000000004,
+      "x2": 0.0,
+      "x3": 0.20000000000000004
+    },
+    {
+      "step": 0.27,
+      "method": "journal AFBS",
+      "updates": 1,
+      "first_move": 3.925231146709438e-17,
+      "objective": 0.20294372515228593,
+      "selected_residual_at_step": 0.0,
+      "x1": 0.20000000000000004,
+      "x2": 0.0,
+      "x3": 0.20000000000000004
+    },
+    {
+      "step": 0.27,
+      "method": "pDCA",
+      "updates": 1,
+      "first_move": 0.0,
+      "objective": 0.20294372515228593,
+      "selected_residual_at_step": 3.925231146709438e-17,
+      "x1": 0.2,
+      "x2": 0.0,
+      "x3": 0.2
+    },
+    {
+      "step": 0.3,
+      "method": "PGM",
+      "updates": 72,
+      "first_move": 0.2184508626360204,
+      "objective": 0.12147186257614295,
+      "selected_residual_at_step": 6.178946243551309e-13,
+      "x1": 0.4928932188113929,
+      "x2": 0.0,
+      "x3": 0.0
+    },
+    {
+      "step": 0.3,
+      "method": "journal AFBS",
+      "updates": 56,
+      "first_move": 0.2184508626360204,
+      "objective": 0.12147186257614295,
+      "selected_residual_at_step": 5.599409824696977e-13,
+      "x1": 0.492893218811586,
+      "x2": 0.0,
+      "x3": 0.0
+    },
+    {
+      "step": 0.3,
+      "method": "pDCA",
+      "updates": 1,
+      "first_move": 0.0,
+      "objective": 0.20294372515228593,
+      "selected_residual_at_step": 0.2184508626360204,
+      "x1": 0.2,
+      "x2": 0.0,
+      "x3": 0.2
+    }
+  ],
+  "cycle": {
+    "cutoff": 0.05719095841793653,
+    "global_value": -0.02,
+    "nonglobal_value": -0.000588745030457187,
+    "paths": {
+      "below": {
+        "identified_at": null,
+        "axis": null,
+        "final_gap": 0.019411254969542813,
+        "distance_to_global": 0.17740310757183197,
+        "accumulated_squared_error": 0.0
+      },
+      "endpoint_stationary": {
+        "identified_at": null,
+        "axis": null,
+        "final_gap": 0.019411254969542813,
+        "distance_to_global": 0.17740310757183197,
+        "accumulated_squared_error": 0.0
+      },
+      "endpoint_escape": {
+        "identified_at": 1,
+        "axis": 1,
+        "final_gap": 2.5222879340702775e-15,
+        "distance_to_global": 7.09243332952525e-08,
+        "accumulated_squared_error": 0.0
+      },
+      "above": {
+        "identified_at": 1,
+        "axis": 1,
+        "final_gap": -3.469446951953614e-18,
+        "distance_to_global": 6.390443729742401e-13,
+        "accumulated_squared_error": 0.0
+      },
+      "variable": {
+        "identified_at": 3,
+        "axis": 1,
+        "final_gap": 1.0408340855860843e-17,
+        "distance_to_global": 5.551115123125783e-17,
+        "accumulated_squared_error": 0.0
+      },
+      "gradient_error": {
+        "identified_at": 3,
+        "axis": 1,
+        "final_gap": 1.0930495050742728e-10,
+        "distance_to_global": 1.4785461204425143e-05,
+        "accumulated_squared_error": 0.002983212728273217
+      }
+    }
+  },
+  "value_error": {
+    "k": 22,
+    "off_axis": 3.725290298461914e-09,
+    "model_excess": 1.8626451249448284e-09,
+    "value_bound": 3.725290298461914e-09,
+    "global_gap": 1.862645149230957e-09
+  },
+  "center_only": {
+    "zero": 0.0,
+    "nonglobal_axis": 0.0,
+    "negative_dense": 0.0
+  },
+  "random_certificates": {
+    "seed": 261126,
+    "nonnegative": {
+      "instances": 96,
+      "supports": 1326,
+      "instances_with_survivor": 44,
+      "multisupport_survivors": 199,
+      "pair_survivors": 155,
+      "all_start_certified": 12
+    },
+    "mixed": {
+      "instances": 96,
+      "supports": 1340,
+      "instances_with_survivor": 48,
+      "multisupport_survivors": 263,
+      "pair_survivors": 199,
+      "all_start_certified": 8
+    }
+  },
+  "large_support_screening": [
+    {
+      "step": "2/25",
+      "surviving_sizes": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "all_start_certified": false
+    },
+    {
+      "step": "1/2",
+      "surviving_sizes": [
+        2
+      ],
+      "all_start_certified": false
+    },
+    {
+      "step": "3/5",
+      "surviving_sizes": [],
+      "all_start_certified": true
+    }
+  ]
+}

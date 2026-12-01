@@ -1,0 +1,14 @@
+{
+  "boxes_by_size": {
+    "3": 3648,
+    "4": 2543,
+    "5": 1956
+  },
+  "boxes_total": 8147,
+  "admissible_multisupport_comparisons": 3912,
+  "survivors": 1984,
+  "excluded_supports": 1928,
+  "dense_query_example": true,
+  "two_dimensional_transition": true,
+  "endpoint_slope": "4/25"
+}

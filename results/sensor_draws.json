@@ -1,0 +1,2839 @@
+[
+  {
+    "dimension": 16,
+    "replicate": 0,
+    "source": 4,
+    "interference_channel": 14,
+    "amplitude": "17/25",
+    "interference": "57/100",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        14
+      ],
+      "coordinate": "493/2600",
+      "threshold": "493/779"
+    },
+    "global_indices": [
+      4
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 1,
+    "source": 2,
+    "interference_channel": 13,
+    "amplitude": "23/25",
+    "interference": "57/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 2,
+    "source": 15,
+    "interference_channel": 6,
+    "amplitude": "18/25",
+    "interference": "53/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      15
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 3,
+    "source": 5,
+    "interference_channel": 7,
+    "amplitude": "18/25",
+    "interference": "57/100",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        7
+      ],
+      "coordinate": "497/2600",
+      "threshold": "497/887"
+    },
+    "global_indices": [
+      5
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 4,
+    "source": 4,
+    "interference_channel": 8,
+    "amplitude": "99/100",
+    "interference": "13/25",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 5,
+    "source": 8,
+    "interference_channel": 9,
+    "amplitude": "83/100",
+    "interference": "9/20",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      8
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 6,
+    "source": 2,
+    "interference_channel": 0,
+    "amplitude": "24/25",
+    "interference": "23/50",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 7,
+    "source": 5,
+    "interference_channel": 14,
+    "amplitude": "33/50",
+    "interference": "27/50",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        14
+      ],
+      "coordinate": "4/25",
+      "threshold": "4/7"
+    },
+    "global_indices": [
+      5
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 8,
+    "source": 4,
+    "interference_channel": 0,
+    "amplitude": "24/25",
+    "interference": "29/50",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 9,
+    "source": 15,
+    "interference_channel": 3,
+    "amplitude": "47/50",
+    "interference": "11/25",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 10,
+    "source": 8,
+    "interference_channel": 2,
+    "amplitude": "9/10",
+    "interference": "43/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 11,
+    "source": 5,
+    "interference_channel": 10,
+    "amplitude": "79/100",
+    "interference": "47/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      5
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 12,
+    "source": 9,
+    "interference_channel": 1,
+    "amplitude": "99/100",
+    "interference": "14/25",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 13,
+    "source": 14,
+    "interference_channel": 0,
+    "amplitude": "77/100",
+    "interference": "53/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      14
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 14,
+    "source": 13,
+    "interference_channel": 2,
+    "amplitude": "21/25",
+    "interference": "57/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      13
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 15,
+    "source": 8,
+    "interference_channel": 4,
+    "amplitude": "37/50",
+    "interference": "29/50",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        4
+      ],
+      "coordinate": "131/650",
+      "threshold": "131/235"
+    },
+    "global_indices": [
+      8
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 16,
+    "source": 3,
+    "interference_channel": 2,
+    "amplitude": "21/25",
+    "interference": "1/2",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      3
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 17,
+    "source": 13,
+    "interference_channel": 1,
+    "amplitude": "13/20",
+    "interference": "9/20",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      13
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 18,
+    "source": 11,
+    "interference_channel": 4,
+    "amplitude": "17/25",
+    "interference": "27/50",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      11
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 19,
+    "source": 1,
+    "interference_channel": 9,
+    "amplitude": "9/10",
+    "interference": "11/20",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 20,
+    "source": 7,
+    "interference_channel": 15,
+    "amplitude": "77/100",
+    "interference": "12/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      7
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 21,
+    "source": 9,
+    "interference_channel": 6,
+    "amplitude": "99/100",
+    "interference": "14/25",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 22,
+    "source": 3,
+    "interference_channel": 15,
+    "amplitude": "13/20",
+    "interference": "59/100",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        15
+      ],
+      "coordinate": "27/130",
+      "threshold": "45/58"
+    },
+    "global_indices": [
+      3
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 23,
+    "source": 10,
+    "interference_channel": 11,
+    "amplitude": "23/25",
+    "interference": "1/2",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 24,
+    "source": 6,
+    "interference_channel": 1,
+    "amplitude": "9/10",
+    "interference": "3/5",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 25,
+    "source": 7,
+    "interference_channel": 3,
+    "amplitude": "3/4",
+    "interference": "11/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      7
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 26,
+    "source": 3,
+    "interference_channel": 1,
+    "amplitude": "7/10",
+    "interference": "11/20",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      3
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 27,
+    "source": 15,
+    "interference_channel": 1,
+    "amplitude": "24/25",
+    "interference": "29/50",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 28,
+    "source": 1,
+    "interference_channel": 14,
+    "amplitude": "39/50",
+    "interference": "3/5",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        14
+      ],
+      "coordinate": "289/1300",
+      "threshold": "289/523"
+    },
+    "global_indices": [
+      1
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 29,
+    "source": 8,
+    "interference_channel": 14,
+    "amplitude": "4/5",
+    "interference": "1/2",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      8
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 30,
+    "source": 5,
+    "interference_channel": 0,
+    "amplitude": "81/100",
+    "interference": "59/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      5
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 31,
+    "source": 9,
+    "interference_channel": 2,
+    "amplitude": "69/100",
+    "interference": "1/2",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      9
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 32,
+    "source": 13,
+    "interference_channel": 11,
+    "amplitude": "13/20",
+    "interference": "12/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      13
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 33,
+    "source": 4,
+    "interference_channel": 8,
+    "amplitude": "71/100",
+    "interference": "14/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      4
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 34,
+    "source": 10,
+    "interference_channel": 14,
+    "amplitude": "19/25",
+    "interference": "11/20",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      10
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 35,
+    "source": 6,
+    "interference_channel": 0,
+    "amplitude": "21/25",
+    "interference": "14/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      6
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 36,
+    "source": 4,
+    "interference_channel": 15,
+    "amplitude": "7/10",
+    "interference": "59/100",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        15
+      ],
+      "coordinate": "109/520",
+      "threshold": "545/831"
+    },
+    "global_indices": [
+      4
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 37,
+    "source": 7,
+    "interference_channel": 13,
+    "amplitude": "47/50",
+    "interference": "9/20",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 38,
+    "source": 2,
+    "interference_channel": 3,
+    "amplitude": "83/100",
+    "interference": "43/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      2
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 39,
+    "source": 13,
+    "interference_channel": 3,
+    "amplitude": "33/50",
+    "interference": "27/50",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        3
+      ],
+      "coordinate": "4/25",
+      "threshold": "4/7"
+    },
+    "global_indices": [
+      13
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 40,
+    "source": 0,
+    "interference_channel": 8,
+    "amplitude": "17/25",
+    "interference": "29/50",
+    "step": "45/82",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        8
+      ],
+      "coordinate": "259/1300",
+      "threshold": "259/389"
+    },
+    "global_indices": [
+      0
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 41,
+    "source": 7,
+    "interference_channel": 9,
+    "amplitude": "19/25",
+    "interference": "49/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      7
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 42,
+    "source": 3,
+    "interference_channel": 2,
+    "amplitude": "67/100",
+    "interference": "12/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      3
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 43,
+    "source": 9,
+    "interference_channel": 1,
+    "amplitude": "43/50",
+    "interference": "59/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 44,
+    "source": 13,
+    "interference_channel": 0,
+    "amplitude": "81/100",
+    "interference": "57/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      13
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 45,
+    "source": 7,
+    "interference_channel": 14,
+    "amplitude": "39/50",
+    "interference": "27/50",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      7
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 46,
+    "source": 11,
+    "interference_channel": 1,
+    "amplitude": "79/100",
+    "interference": "43/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      11
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 47,
+    "source": 5,
+    "interference_channel": 15,
+    "amplitude": "99/100",
+    "interference": "53/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 48,
+    "source": 0,
+    "interference_channel": 4,
+    "amplitude": "79/100",
+    "interference": "14/25",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      0
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 49,
+    "source": 4,
+    "interference_channel": 7,
+    "amplitude": "22/25",
+    "interference": "59/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 50,
+    "source": 6,
+    "interference_channel": 9,
+    "amplitude": "9/10",
+    "interference": "11/20",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 51,
+    "source": 1,
+    "interference_channel": 5,
+    "amplitude": "7/10",
+    "interference": "23/50",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      1
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 52,
+    "source": 9,
+    "interference_channel": 7,
+    "amplitude": "43/50",
+    "interference": "57/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 53,
+    "source": 7,
+    "interference_channel": 1,
+    "amplitude": "22/25",
+    "interference": "29/50",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 54,
+    "source": 2,
+    "interference_channel": 11,
+    "amplitude": "71/100",
+    "interference": "9/20",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      2
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 55,
+    "source": 8,
+    "interference_channel": 13,
+    "amplitude": "93/100",
+    "interference": "14/25",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 16,
+    "replicate": 56,
+    "source": 12,
+    "interference_channel": 7,
+    "amplitude": "17/25",
+    "interference": "51/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      12
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 57,
+    "source": 7,
+    "interference_channel": 15,
+    "amplitude": "3/4",
+    "interference": "51/100",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      7
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 58,
+    "source": 4,
+    "interference_channel": 10,
+    "amplitude": "81/100",
+    "interference": "11/20",
+    "step": "45/82",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      4
+    ]
+  },
+  {
+    "dimension": 16,
+    "replicate": 59,
+    "source": 5,
+    "interference_channel": 0,
+    "amplitude": "89/100",
+    "interference": "49/100",
+    "step": "45/82",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 0,
+    "source": 36,
+    "interference_channel": 18,
+    "amplitude": "17/25",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        18
+      ],
+      "coordinate": "109/1300",
+      "threshold": "109/395"
+    },
+    "global_indices": [
+      36
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 1,
+    "source": 29,
+    "interference_channel": 38,
+    "amplitude": "17/20",
+    "interference": "47/100",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      29
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 2,
+    "source": 13,
+    "interference_channel": 22,
+    "amplitude": "17/25",
+    "interference": "13/25",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        22
+      ],
+      "coordinate": "46/325",
+      "threshold": "23/49"
+    },
+    "global_indices": [
+      13
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 3,
+    "source": 50,
+    "interference_channel": 30,
+    "amplitude": "13/20",
+    "interference": "11/20",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        30
+      ],
+      "coordinate": "11/65",
+      "threshold": "22/35"
+    },
+    "global_indices": [
+      50
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 4,
+    "source": 24,
+    "interference_channel": 56,
+    "amplitude": "41/50",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      24
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 5,
+    "source": 44,
+    "interference_channel": 16,
+    "amplitude": "18/25",
+    "interference": "43/100",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      44
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 6,
+    "source": 56,
+    "interference_channel": 59,
+    "amplitude": "83/100",
+    "interference": "59/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        59
+      ],
+      "coordinate": "279/1300",
+      "threshold": "93/197"
+    },
+    "global_indices": [
+      56
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 7,
+    "source": 17,
+    "interference_channel": 38,
+    "amplitude": "73/100",
+    "interference": "3/5",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        38
+      ],
+      "coordinate": "573/2600",
+      "threshold": "573/911"
+    },
+    "global_indices": [
+      17
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 8,
+    "source": 45,
+    "interference_channel": 37,
+    "amplitude": "71/100",
+    "interference": "27/50",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        37
+      ],
+      "coordinate": "421/2600",
+      "threshold": "421/863"
+    },
+    "global_indices": [
+      45
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 9,
+    "source": 51,
+    "interference_channel": 30,
+    "amplitude": "91/100",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 10,
+    "source": 30,
+    "interference_channel": 7,
+    "amplitude": "73/100",
+    "interference": "11/25",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      30
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 11,
+    "source": 16,
+    "interference_channel": 51,
+    "amplitude": "37/50",
+    "interference": "1/2",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        51
+      ],
+      "coordinate": "81/650",
+      "threshold": "27/79"
+    },
+    "global_indices": [
+      16
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 12,
+    "source": 11,
+    "interference_channel": 59,
+    "amplitude": "79/100",
+    "interference": "59/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        59
+      ],
+      "coordinate": "277/1300",
+      "threshold": "277/537"
+    },
+    "global_indices": [
+      11
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 13,
+    "source": 4,
+    "interference_channel": 46,
+    "amplitude": "99/100",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 14,
+    "source": 61,
+    "interference_channel": 8,
+    "amplitude": "41/50",
+    "interference": "14/25",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        8
+      ],
+      "coordinate": "241/1300",
+      "threshold": "241/579"
+    },
+    "global_indices": [
+      61
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 15,
+    "source": 31,
+    "interference_channel": 21,
+    "amplitude": "97/100",
+    "interference": "9/20",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 16,
+    "source": 8,
+    "interference_channel": 55,
+    "amplitude": "4/5",
+    "interference": "43/100",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      8
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 17,
+    "source": 41,
+    "interference_channel": 2,
+    "amplitude": "77/100",
+    "interference": "49/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        2
+      ],
+      "coordinate": "151/1300",
+      "threshold": "151/515"
+    },
+    "global_indices": [
+      41
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 18,
+    "source": 18,
+    "interference_channel": 49,
+    "amplitude": "67/100",
+    "interference": "11/20",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        49
+      ],
+      "coordinate": "17/100",
+      "threshold": "17/29"
+    },
+    "global_indices": [
+      18
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 19,
+    "source": 26,
+    "interference_channel": 14,
+    "amplitude": "18/25",
+    "interference": "9/20",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      26
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 20,
+    "source": 32,
+    "interference_channel": 4,
+    "amplitude": "83/100",
+    "interference": "1/2",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        4
+      ],
+      "coordinate": "333/2600",
+      "threshold": "111/397"
+    },
+    "global_indices": [
+      32
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 21,
+    "source": 13,
+    "interference_channel": 23,
+    "amplitude": "91/100",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 22,
+    "source": 24,
+    "interference_channel": 42,
+    "amplitude": "19/25",
+    "interference": "57/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        42
+      ],
+      "coordinate": "501/2600",
+      "threshold": "501/995"
+    },
+    "global_indices": [
+      24
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 23,
+    "source": 20,
+    "interference_channel": 23,
+    "amplitude": "19/20",
+    "interference": "3/5",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 24,
+    "source": 8,
+    "interference_channel": 41,
+    "amplitude": "87/100",
+    "interference": "11/25",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 25,
+    "source": 63,
+    "interference_channel": 58,
+    "amplitude": "37/50",
+    "interference": "59/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        58
+      ],
+      "coordinate": "549/2600",
+      "threshold": "183/313"
+    },
+    "global_indices": [
+      63
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 26,
+    "source": 22,
+    "interference_channel": 14,
+    "amplitude": "47/50",
+    "interference": "59/100",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 27,
+    "source": 46,
+    "interference_channel": 62,
+    "amplitude": "39/50",
+    "interference": "1/2",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        62
+      ],
+      "coordinate": "41/325",
+      "threshold": "41/132"
+    },
+    "global_indices": [
+      46
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 28,
+    "source": 62,
+    "interference_channel": 11,
+    "amplitude": "17/25",
+    "interference": "43/100",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      62
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 29,
+    "source": 28,
+    "interference_channel": 16,
+    "amplitude": "73/100",
+    "interference": "49/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        16
+      ],
+      "coordinate": "149/1300",
+      "threshold": "149/461"
+    },
+    "global_indices": [
+      28
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 30,
+    "source": 33,
+    "interference_channel": 1,
+    "amplitude": "9/10",
+    "interference": "51/100",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 31,
+    "source": 59,
+    "interference_channel": 4,
+    "amplitude": "67/100",
+    "interference": "51/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        4
+      ],
+      "coordinate": "171/1300",
+      "threshold": "171/379"
+    },
+    "global_indices": [
+      59
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 32,
+    "source": 8,
+    "interference_channel": 11,
+    "amplitude": "19/25",
+    "interference": "11/20",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        11
+      ],
+      "coordinate": "451/2600",
+      "threshold": "451/997"
+    },
+    "global_indices": [
+      8
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 33,
+    "source": 43,
+    "interference_channel": 44,
+    "amplitude": "49/50",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 34,
+    "source": 15,
+    "interference_channel": 34,
+    "amplitude": "39/50",
+    "interference": "14/25",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        34
+      ],
+      "coordinate": "239/1300",
+      "threshold": "239/525"
+    },
+    "global_indices": [
+      15
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 35,
+    "source": 31,
+    "interference_channel": 36,
+    "amplitude": "91/100",
+    "interference": "9/20",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 36,
+    "source": 28,
+    "interference_channel": 13,
+    "amplitude": "87/100",
+    "interference": "27/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 37,
+    "source": 43,
+    "interference_channel": 7,
+    "amplitude": "47/50",
+    "interference": "11/20",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 38,
+    "source": 5,
+    "interference_channel": 55,
+    "amplitude": "73/100",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      5
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 39,
+    "source": 28,
+    "interference_channel": 13,
+    "amplitude": "43/50",
+    "interference": "13/25",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 40,
+    "source": 44,
+    "interference_channel": 57,
+    "amplitude": "83/100",
+    "interference": "14/25",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        57
+      ],
+      "coordinate": "483/2600",
+      "threshold": "161/395"
+    },
+    "global_indices": [
+      44
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 41,
+    "source": 21,
+    "interference_channel": 30,
+    "amplitude": "4/5",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      21
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 42,
+    "source": 21,
+    "interference_channel": 56,
+    "amplitude": "71/100",
+    "interference": "51/100",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        56
+      ],
+      "coordinate": "173/1300",
+      "threshold": "173/433"
+    },
+    "global_indices": [
+      21
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 43,
+    "source": 59,
+    "interference_channel": 8,
+    "amplitude": "17/20",
+    "interference": "3/5",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        8
+      ],
+      "coordinate": "9/40",
+      "threshold": "9/19"
+    },
+    "global_indices": [
+      59
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 44,
+    "source": 41,
+    "interference_channel": 59,
+    "amplitude": "49/50",
+    "interference": "12/25",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 45,
+    "source": 6,
+    "interference_channel": 13,
+    "amplitude": "81/100",
+    "interference": "47/100",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      6
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 46,
+    "source": 55,
+    "interference_channel": 23,
+    "amplitude": "37/50",
+    "interference": "23/50",
+    "step": "45/178",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      55
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 47,
+    "source": 36,
+    "interference_channel": 15,
+    "amplitude": "81/100",
+    "interference": "11/20",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        15
+      ],
+      "coordinate": "57/325",
+      "threshold": "114/283"
+    },
+    "global_indices": [
+      36
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 48,
+    "source": 40,
+    "interference_channel": 14,
+    "amplitude": "87/100",
+    "interference": "3/5",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 49,
+    "source": 50,
+    "interference_channel": 59,
+    "amplitude": "7/10",
+    "interference": "13/25",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        59
+      ],
+      "coordinate": "37/260",
+      "threshold": "185/419"
+    },
+    "global_indices": [
+      50
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 50,
+    "source": 32,
+    "interference_channel": 21,
+    "amplitude": "47/50",
+    "interference": "9/20",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 51,
+    "source": 36,
+    "interference_channel": 54,
+    "amplitude": "99/100",
+    "interference": "21/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 52,
+    "source": 37,
+    "interference_channel": 40,
+    "amplitude": "39/50",
+    "interference": "11/20",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        40
+      ],
+      "coordinate": "453/2600",
+      "threshold": "453/1051"
+    },
+    "global_indices": [
+      37
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 53,
+    "source": 35,
+    "interference_channel": 52,
+    "amplitude": "69/100",
+    "interference": "3/5",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        52
+      ],
+      "coordinate": "569/2600",
+      "threshold": "569/803"
+    },
+    "global_indices": [
+      35
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 54,
+    "source": 61,
+    "interference_channel": 53,
+    "amplitude": "18/25",
+    "interference": "12/25",
+    "step": "45/178",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        53
+      ],
+      "coordinate": "34/325",
+      "threshold": "17/56"
+    },
+    "global_indices": [
+      61
+    ]
+  },
+  {
+    "dimension": 64,
+    "replicate": 55,
+    "source": 36,
+    "interference_channel": 38,
+    "amplitude": "99/100",
+    "interference": "47/100",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 56,
+    "source": 43,
+    "interference_channel": 52,
+    "amplitude": "24/25",
+    "interference": "9/20",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 57,
+    "source": 0,
+    "interference_channel": 51,
+    "amplitude": "89/100",
+    "interference": "21/50",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 58,
+    "source": 0,
+    "interference_channel": 55,
+    "amplitude": "19/20",
+    "interference": "59/100",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 64,
+    "replicate": 59,
+    "source": 31,
+    "interference_channel": 42,
+    "amplitude": "23/25",
+    "interference": "43/100",
+    "step": "45/178",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 0,
+    "source": 18,
+    "interference_channel": 94,
+    "amplitude": "24/25",
+    "interference": "51/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 1,
+    "source": 12,
+    "interference_channel": 73,
+    "amplitude": "19/25",
+    "interference": "12/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        73
+      ],
+      "coordinate": "69/650",
+      "threshold": "69/251"
+    },
+    "global_indices": [
+      12
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 2,
+    "source": 59,
+    "interference_channel": 3,
+    "amplitude": "33/50",
+    "interference": "13/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        3
+      ],
+      "coordinate": "183/1300",
+      "threshold": "183/365"
+    },
+    "global_indices": [
+      59
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 3,
+    "source": 78,
+    "interference_channel": 63,
+    "amplitude": "43/50",
+    "interference": "9/20",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 4,
+    "source": 42,
+    "interference_channel": 47,
+    "amplitude": "73/100",
+    "interference": "53/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        47
+      ],
+      "coordinate": "199/1300",
+      "threshold": "199/459"
+    },
+    "global_indices": [
+      42
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 5,
+    "source": 7,
+    "interference_channel": 89,
+    "amplitude": "47/50",
+    "interference": "47/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 6,
+    "source": 30,
+    "interference_channel": 11,
+    "amplitude": "47/50",
+    "interference": "23/50",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 7,
+    "source": 72,
+    "interference_channel": 91,
+    "amplitude": "71/100",
+    "interference": "3/5",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        91
+      ],
+      "coordinate": "571/2600",
+      "threshold": "571/857"
+    },
+    "global_indices": [
+      72
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 8,
+    "source": 38,
+    "interference_channel": 14,
+    "amplitude": "77/100",
+    "interference": "27/50",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        14
+      ],
+      "coordinate": "427/2600",
+      "threshold": "427/1025"
+    },
+    "global_indices": [
+      38
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 9,
+    "source": 25,
+    "interference_channel": 43,
+    "amplitude": "22/25",
+    "interference": "57/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 10,
+    "source": 94,
+    "interference_channel": 43,
+    "amplitude": "23/25",
+    "interference": "11/25",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 11,
+    "source": 42,
+    "interference_channel": 15,
+    "amplitude": "67/100",
+    "interference": "11/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        15
+      ],
+      "coordinate": "167/2600",
+      "threshold": "167/765"
+    },
+    "global_indices": [
+      42
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 12,
+    "source": 94,
+    "interference_channel": 71,
+    "amplitude": "81/100",
+    "interference": "49/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        71
+      ],
+      "coordinate": "153/1300",
+      "threshold": "153/569"
+    },
+    "global_indices": [
+      94
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 13,
+    "source": 30,
+    "interference_channel": 11,
+    "amplitude": "9/10",
+    "interference": "9/20",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 14,
+    "source": 11,
+    "interference_channel": 60,
+    "amplitude": "47/50",
+    "interference": "1/2",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 15,
+    "source": 68,
+    "interference_channel": 20,
+    "amplitude": "43/50",
+    "interference": "13/25",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 16,
+    "source": 22,
+    "interference_channel": 60,
+    "amplitude": "17/20",
+    "interference": "9/20",
+    "step": "45/242",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      22
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 17,
+    "source": 6,
+    "interference_channel": 3,
+    "amplitude": "9/10",
+    "interference": "13/25",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 18,
+    "source": 88,
+    "interference_channel": 24,
+    "amplitude": "77/100",
+    "interference": "51/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        24
+      ],
+      "coordinate": "44/325",
+      "threshold": "88/257"
+    },
+    "global_indices": [
+      88
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 19,
+    "source": 82,
+    "interference_channel": 76,
+    "amplitude": "97/100",
+    "interference": "9/20",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 20,
+    "source": 49,
+    "interference_channel": 21,
+    "amplitude": "4/5",
+    "interference": "13/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        21
+      ],
+      "coordinate": "19/130",
+      "threshold": "95/277"
+    },
+    "global_indices": [
+      49
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 21,
+    "source": 59,
+    "interference_channel": 88,
+    "amplitude": "22/25",
+    "interference": "1/2",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 22,
+    "source": 65,
+    "interference_channel": 16,
+    "amplitude": "67/100",
+    "interference": "9/20",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        16
+      ],
+      "coordinate": "24/325",
+      "threshold": "48/191"
+    },
+    "global_indices": [
+      65
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 23,
+    "source": 76,
+    "interference_channel": 39,
+    "amplitude": "67/100",
+    "interference": "57/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        39
+      ],
+      "coordinate": "123/650",
+      "threshold": "123/188"
+    },
+    "global_indices": [
+      76
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 24,
+    "source": 87,
+    "interference_channel": 31,
+    "amplitude": "19/20",
+    "interference": "23/50",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 25,
+    "source": 22,
+    "interference_channel": 0,
+    "amplitude": "17/20",
+    "interference": "21/50",
+    "step": "45/242",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      22
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 26,
+    "source": 37,
+    "interference_channel": 74,
+    "amplitude": "71/100",
+    "interference": "27/50",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        74
+      ],
+      "coordinate": "421/2600",
+      "threshold": "421/863"
+    },
+    "global_indices": [
+      37
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 27,
+    "source": 16,
+    "interference_channel": 42,
+    "amplitude": "18/25",
+    "interference": "53/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        42
+      ],
+      "coordinate": "397/2600",
+      "threshold": "397/891"
+    },
+    "global_indices": [
+      16
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 28,
+    "source": 83,
+    "interference_channel": 81,
+    "amplitude": "97/100",
+    "interference": "59/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 29,
+    "source": 74,
+    "interference_channel": 68,
+    "amplitude": "21/25",
+    "interference": "9/20",
+    "step": "45/242",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      74
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 30,
+    "source": 51,
+    "interference_channel": 84,
+    "amplitude": "41/50",
+    "interference": "3/5",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        84
+      ],
+      "coordinate": "291/1300",
+      "threshold": "291/577"
+    },
+    "global_indices": [
+      51
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 31,
+    "source": 11,
+    "interference_channel": 68,
+    "amplitude": "24/25",
+    "interference": "57/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 32,
+    "source": 16,
+    "interference_channel": 59,
+    "amplitude": "21/25",
+    "interference": "49/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        59
+      ],
+      "coordinate": "309/2600",
+      "threshold": "309/1219"
+    },
+    "global_indices": [
+      16
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 33,
+    "source": 32,
+    "interference_channel": 64,
+    "amplitude": "37/50",
+    "interference": "1/2",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        64
+      ],
+      "coordinate": "81/650",
+      "threshold": "27/79"
+    },
+    "global_indices": [
+      32
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 34,
+    "source": 66,
+    "interference_channel": 49,
+    "amplitude": "19/25",
+    "interference": "12/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        49
+      ],
+      "coordinate": "69/650",
+      "threshold": "69/251"
+    },
+    "global_indices": [
+      66
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 35,
+    "source": 86,
+    "interference_channel": 35,
+    "amplitude": "33/50",
+    "interference": "13/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        35
+      ],
+      "coordinate": "183/1300",
+      "threshold": "183/365"
+    },
+    "global_indices": [
+      86
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 36,
+    "source": 21,
+    "interference_channel": 82,
+    "amplitude": "9/10",
+    "interference": "23/50",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 37,
+    "source": 93,
+    "interference_channel": 70,
+    "amplitude": "19/20",
+    "interference": "21/50",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 38,
+    "source": 31,
+    "interference_channel": 41,
+    "amplitude": "18/25",
+    "interference": "1/2",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        41
+      ],
+      "coordinate": "161/1300",
+      "threshold": "161/447"
+    },
+    "global_indices": [
+      31
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 39,
+    "source": 47,
+    "interference_channel": 10,
+    "amplitude": "13/20",
+    "interference": "21/50",
+    "step": "45/242",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      47
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 40,
+    "source": 50,
+    "interference_channel": 79,
+    "amplitude": "33/50",
+    "interference": "53/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        79
+      ],
+      "coordinate": "391/2600",
+      "threshold": "391/729"
+    },
+    "global_indices": [
+      50
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 41,
+    "source": 75,
+    "interference_channel": 70,
+    "amplitude": "97/100",
+    "interference": "23/50",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 42,
+    "source": 80,
+    "interference_channel": 48,
+    "amplitude": "23/25",
+    "interference": "11/20",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 43,
+    "source": 47,
+    "interference_channel": 28,
+    "amplitude": "43/50",
+    "interference": "59/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 44,
+    "source": 5,
+    "interference_channel": 76,
+    "amplitude": "71/100",
+    "interference": "53/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        76
+      ],
+      "coordinate": "99/650",
+      "threshold": "11/24"
+    },
+    "global_indices": [
+      5
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 45,
+    "source": 71,
+    "interference_channel": 69,
+    "amplitude": "99/100",
+    "interference": "57/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 46,
+    "source": 20,
+    "interference_channel": 53,
+    "amplitude": "73/100",
+    "interference": "29/50",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        53
+      ],
+      "coordinate": "523/2600",
+      "threshold": "523/913"
+    },
+    "global_indices": [
+      20
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 47,
+    "source": 70,
+    "interference_channel": 75,
+    "amplitude": "77/100",
+    "interference": "23/50",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        75
+      ],
+      "coordinate": "227/2600",
+      "threshold": "227/1033"
+    },
+    "global_indices": [
+      70
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 48,
+    "source": 94,
+    "interference_channel": 63,
+    "amplitude": "4/5",
+    "interference": "12/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        63
+      ],
+      "coordinate": "7/65",
+      "threshold": "35/139"
+    },
+    "global_indices": [
+      94
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 49,
+    "source": 44,
+    "interference_channel": 27,
+    "amplitude": "39/50",
+    "interference": "27/50",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        27
+      ],
+      "coordinate": "107/650",
+      "threshold": "107/263"
+    },
+    "global_indices": [
+      44
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 50,
+    "source": 95,
+    "interference_channel": 19,
+    "amplitude": "87/100",
+    "interference": "11/20",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 51,
+    "source": 2,
+    "interference_channel": 27,
+    "amplitude": "99/100",
+    "interference": "43/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 52,
+    "source": 20,
+    "interference_channel": 74,
+    "amplitude": "99/100",
+    "interference": "59/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 53,
+    "source": 40,
+    "interference_channel": 91,
+    "amplitude": "83/100",
+    "interference": "43/100",
+    "step": "45/242",
+    "status": "global",
+    "witness": null,
+    "global_indices": [
+      40
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 54,
+    "source": 1,
+    "interference_channel": 58,
+    "amplitude": "91/100",
+    "interference": "23/50",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 55,
+    "source": 14,
+    "interference_channel": 56,
+    "amplitude": "23/25",
+    "interference": "57/100",
+    "step": "45/242",
+    "status": "outside_hypotheses",
+    "witness": null,
+    "global_indices": null
+  },
+  {
+    "dimension": 96,
+    "replicate": 56,
+    "source": 0,
+    "interference_channel": 75,
+    "amplitude": "37/50",
+    "interference": "27/50",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        75
+      ],
+      "coordinate": "53/325",
+      "threshold": "53/118"
+    },
+    "global_indices": [
+      0
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 57,
+    "source": 53,
+    "interference_channel": 56,
+    "amplitude": "73/100",
+    "interference": "11/20",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        56
+      ],
+      "coordinate": "56/325",
+      "threshold": "112/229"
+    },
+    "global_indices": [
+      53
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 58,
+    "source": 82,
+    "interference_channel": 42,
+    "amplitude": "41/50",
+    "interference": "49/100",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        42
+      ],
+      "coordinate": "307/2600",
+      "threshold": "307/1165"
+    },
+    "global_indices": [
+      82
+    ]
+  },
+  {
+    "dimension": 96,
+    "replicate": 59,
+    "source": 13,
+    "interference_channel": 78,
+    "amplitude": "67/100",
+    "interference": "11/25",
+    "step": "45/242",
+    "status": "stationary_witness",
+    "witness": {
+      "kind": "axis",
+      "support": [
+        78
+      ],
+      "coordinate": "167/2600",
+      "threshold": "167/765"
+    },
+    "global_indices": [
+      13
+    ]
+  }
+]

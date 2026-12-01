@@ -1,0 +1,29 @@
+{
+  "seed": 26112602,
+  "families": {
+    "signed mixed": 10,
+    "sign-aligned": 6,
+    "singular projection": 2,
+    "singular cycle": 1
+  },
+  "objective_order": {
+    "below": 0,
+    "equal": 27,
+    "above": 175
+  },
+  "instances": 19,
+  "supports": 213,
+  "full_sign_patterns": 1034,
+  "critical_points": 202,
+  "multicoordinate_critical_points": 135,
+  "spectral_poles_rejected": 2502,
+  "proximal_membership_checks": 606,
+  "all_start_support_checks": 57,
+  "all_start_pair_checks": 57,
+  "cycle_endpoint": {
+    "threshold_exact": "1 - 2*sqrt(2)/3",
+    "threshold_approx": 0.05719095841793664,
+    "stationary_output_and_signed_axis_both_minimize_model": true,
+    "axis_output_decrease": 0.0056854249492380195
+  }
+}

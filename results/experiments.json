@@ -1,0 +1,305 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "threads": "1",
+  "fixtures": {
+    "near_birth_pairs": 1,
+    "near_birth_cutoff": 7.99999999982e-11,
+    "endpoint": [
+      {
+        "offset": "-1/1000000000000",
+        "fixed": true,
+        "geometric_screen": null,
+        "min_abs_predicate": "155087500002857207500015673500000019683/9492187500000000000000000000000000000000000000000000"
+      },
+      {
+        "offset": "0",
+        "fixed": true,
+        "geometric_screen": null,
+        "min_abs_predicate": "0"
+      },
+      {
+        "offset": "1/1000000000000",
+        "fixed": false,
+        "geometric_screen": null,
+        "min_abs_predicate": "155087499997142792500015673499999980317/9492187500000000000000000000000000000000000000000000"
+      },
+      {
+        "offset": "1/100000000",
+        "fixed": false,
+        "geometric_screen": null,
+        "min_abs_predicate": "155087471427926567349980317/949218750000000000000000000000000000"
+      }
+    ],
+    "owl_count": 2,
+    "empty_window": {
+      "status": "stationary_witness",
+      "global_indices": [
+        1
+      ],
+      "optimal_value": "-1/125",
+      "tested_axes": 1,
+      "tested_pairs": 0,
+      "min_abs_pair_predicate": null,
+      "witness": {
+        "kind": "axis",
+        "support": [
+          0
+        ],
+        "coordinate": "1/10",
+        "threshold": "1/4"
+      },
+      "strict_window": {
+        "exists": false,
+        "blocking_support": [
+          0
+        ]
+      }
+    },
+    "pair_blocked_window": {
+      "exists": false,
+      "blocking_support": [
+        0,
+        1
+      ]
+    }
+  },
+  "benchmarks": [
+    {
+      "family": "mixed",
+      "n": 8,
+      "validation_s": 0.000286030999632203,
+      "pair_s": 0.00039050899977155495,
+      "axis_s": 3.279000156908296e-05,
+      "allocated_peak_KiB": 9.984375,
+      "pairs": 28,
+      "min_abs_predicate": "6093112151/10240000000000",
+      "exhaustive_s": 0.026880368999627535,
+      "exhaustive_count": 247
+    },
+    {
+      "family": "mixed",
+      "n": 10,
+      "validation_s": 0.0005041509994043736,
+      "pair_s": 0.000624091999270604,
+      "axis_s": 3.974999890488107e-05,
+      "allocated_peak_KiB": 13.6171875,
+      "pairs": 45,
+      "min_abs_predicate": "15676520951/25000000000000",
+      "exhaustive_s": 0.1625645270014502,
+      "exhaustive_count": 1002
+    },
+    {
+      "family": "mixed",
+      "n": 16,
+      "validation_s": 0.0012732809991575778,
+      "pair_s": 0.001631750999877113,
+      "axis_s": 7.144800110836513e-05,
+      "allocated_peak_KiB": 34.0234375,
+      "pairs": 120,
+      "min_abs_predicate": "110880145751/163840000000000"
+    },
+    {
+      "family": "mixed",
+      "n": 32,
+      "validation_s": 0.004265575000317767,
+      "pair_s": 0.0068152300009387545,
+      "axis_s": 0.00012033199891448021,
+      "allocated_peak_KiB": 127.1015625,
+      "pairs": 496,
+      "min_abs_predicate": "1886623480151/2621440000000000"
+    },
+    {
+      "family": "mixed",
+      "n": 64,
+      "validation_s": 0.015568635000818176,
+      "pair_s": 0.0281999500002712,
+      "axis_s": 0.00023538500136055518,
+      "allocated_peak_KiB": 495.21875,
+      "pairs": 2016,
+      "min_abs_predicate": "31107996817751/41943040000000000"
+    },
+    {
+      "family": "mixed",
+      "n": 128,
+      "validation_s": 0.06413485600023705,
+      "pair_s": 0.11643126600029063,
+      "axis_s": 0.0005476459991768934,
+      "allocated_peak_KiB": 1958.2734375,
+      "pairs": 8128,
+      "min_abs_predicate": "505190904568151/671088640000000000"
+    },
+    {
+      "family": "singular",
+      "n": 8,
+      "validation_s": 0.0004314009984227596,
+      "pair_s": 0.0006157089992484543,
+      "axis_s": 3.841800025838893e-05,
+      "allocated_peak_KiB": 6.96875,
+      "pairs": 28,
+      "min_abs_predicate": "72479/4000000",
+      "exhaustive_s": 0.00270540100063954,
+      "exhaustive_count": 28
+    },
+    {
+      "family": "singular",
+      "n": 16,
+      "validation_s": 0.0009927470000548055,
+      "pair_s": 0.0018581219992483966,
+      "axis_s": 6.198400114953984e-05,
+      "allocated_peak_KiB": 20.8984375,
+      "pairs": 120,
+      "min_abs_predicate": "72479/4000000"
+    },
+    {
+      "family": "singular",
+      "n": 32,
+      "validation_s": 0.0043906719984079245,
+      "pair_s": 0.009491436001553666,
+      "axis_s": 0.00012126300134696066,
+      "allocated_peak_KiB": 72.6640625,
+      "pairs": 496,
+      "min_abs_predicate": "72479/4000000"
+    },
+    {
+      "family": "singular",
+      "n": 64,
+      "validation_s": 0.019234282000979874,
+      "pair_s": 0.035025119001147687,
+      "axis_s": 0.0002707189996726811,
+      "allocated_peak_KiB": 272.09375,
+      "pairs": 2016,
+      "min_abs_predicate": "72479/4000000"
+    },
+    {
+      "family": "singular",
+      "n": 128,
+      "validation_s": 0.05974572699960845,
+      "pair_s": 0.1273104769989004,
+      "axis_s": 0.0005702399994333973,
+      "allocated_peak_KiB": 1057.8359375,
+      "pairs": 8128,
+      "min_abs_predicate": "72479/4000000"
+    }
+  ],
+  "elimination": [
+    {
+      "lower": "1/100",
+      "status": "stationary_witness",
+      "pairs": 1,
+      "validation_s": 0.0003888159990310669,
+      "decision_s": 0.0013599020003312035
+    },
+    {
+      "lower": "1/10",
+      "status": "global",
+      "pairs": 28,
+      "validation_s": 0.0003888159990310669,
+      "decision_s": 0.0003756869991775602
+    }
+  ],
+  "gaussian": [
+    {
+      "rows": 16,
+      "median_coherence": 0.7651856432090576,
+      "eligible": [
+        74,
+        0,
+        0
+      ]
+    },
+    {
+      "rows": 32,
+      "median_coherence": 0.5897327502681777,
+      "eligible": [
+        100,
+        0,
+        0
+      ]
+    },
+    {
+      "rows": 64,
+      "median_coherence": 0.43480436172077286,
+      "eligible": [
+        100,
+        0,
+        0
+      ]
+    },
+    {
+      "rows": 128,
+      "median_coherence": 0.3091612926272345,
+      "eligible": [
+        100,
+        86,
+        0
+      ]
+    },
+    {
+      "rows": 256,
+      "median_coherence": 0.2250567863735674,
+      "eligible": [
+        100,
+        100,
+        0
+      ]
+    },
+    {
+      "rows": 512,
+      "median_coherence": 0.1555112889945494,
+      "eligible": [
+        100,
+        100,
+        0
+      ]
+    },
+    {
+      "rows": 1024,
+      "median_coherence": 0.10891261718392119,
+      "eligible": [
+        100,
+        100,
+        94
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "n": 16,
+      "step": "45/82",
+      "counts": {
+        "stationary_witness": 9,
+        "outside_hypotheses": 21,
+        "global": 30
+      },
+      "axis_witnesses": 9,
+      "pair_witnesses": 0,
+      "source_matches": 39
+    },
+    {
+      "n": 64,
+      "step": "45/178",
+      "counts": {
+        "stationary_witness": 27,
+        "global": 11,
+        "outside_hypotheses": 22
+      },
+      "axis_witnesses": 27,
+      "pair_witnesses": 0,
+      "source_matches": 38
+    },
+    {
+      "n": 96,
+      "step": "45/242",
+      "counts": {
+        "outside_hypotheses": 26,
+        "stationary_witness": 29,
+        "global": 5
+      },
+      "axis_witnesses": 29,
+      "pair_witnesses": 0,
+      "source_matches": 34
+    }
+  ]
+}

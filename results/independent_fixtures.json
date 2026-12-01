@@ -1,0 +1,98 @@
+{
+  "ordered_pair_test": {
+    "cases": 489,
+    "dimension_3": 63,
+    "ordered_pairs_including_ties": 1222,
+    "dimension_4": 64,
+    "dimension_5": 58,
+    "dimension_6": 57,
+    "dimension_7": 59,
+    "dimension_8": 57,
+    "dimension_9": 60,
+    "dimension_10": 71,
+    "min_pair_squared_norm_gap": 0.39575204804447706,
+    "nearest_boundary_fraction": 0.9995280607079626
+  },
+  "one_in_three_exact_vertices": [
+    [
+      0,
+      true,
+      "5"
+    ],
+    [
+      1,
+      true,
+      "5"
+    ],
+    [
+      2,
+      true,
+      "5"
+    ],
+    [
+      3,
+      true,
+      "5"
+    ],
+    [
+      4,
+      true,
+      "5"
+    ],
+    [
+      5,
+      true,
+      "5"
+    ],
+    [
+      6,
+      true,
+      "5"
+    ],
+    [
+      7,
+      true,
+      "5"
+    ],
+    [
+      8,
+      true,
+      "5"
+    ],
+    [
+      9,
+      true,
+      "5"
+    ],
+    [
+      10,
+      true,
+      "5"
+    ],
+    [
+      11,
+      true,
+      "5"
+    ],
+    [
+      12,
+      true,
+      "5"
+    ],
+    [
+      13,
+      true,
+      "5"
+    ],
+    [
+      14,
+      true,
+      "5"
+    ],
+    [
+      15,
+      false,
+      "22/9"
+    ]
+  ]
+}

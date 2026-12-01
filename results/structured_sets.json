@@ -1,0 +1,12 @@
+{
+  "tests_run": 24,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "Floating-point regressions plus exact integer checks of 20 small Max-Cut identities; not a formal proof checker."
+}
